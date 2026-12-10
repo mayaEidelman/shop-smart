@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>בחירת חנויות לחישוב</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1E6B45}a:hover{color:#14502F}
+input[type=checkbox]{accent-color:#1E6B45}
+</style>
+</helmet>
+<div dir="rtl" style="width: 390px; height: 844px; box-sizing: border-box; background: #F5F6F2; font-family: Rubik, system-ui, sans-serif; color: #15201A; display: flex; flex-direction: column; overflow: hidden">
+  <header style="display: flex; align-items: center; gap: 4px; padding: 16px 16px 4px">
+    <a href="List.dc.html" aria-label="חזרה" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; color: #15201A">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+    <h1 style="margin: 0; font-size: 18px; font-weight: 700">חנויות לחישוב</h1>
+  </header>
+
+  <div style="margin: 6px 16px 0; display: flex; gap: 8px; flex-wrap: wrap">
+    <button aria-pressed="true" style="height: 34px; padding: 0 14px; border-radius: 999px; border: none; background: #15201A; color: #FFFFFF; font-family: inherit; font-size: 13px; font-weight: 600">בית</button>
+    <button aria-pressed="false" style="height: 34px; padding: 0 14px; border-radius: 999px; border: 1px solid #CFD5CC; background: #FFFFFF; color: #15201A; font-family: inherit; font-size: 13px">שבוע עבודה</button>
+    <button style="height: 34px; padding: 0 14px; border-radius: 999px; border: 1px dashed #B8C0B4; background: transparent; color: #3E4842; font-family: inherit; font-size: 13px">+ סט חדש</button>
+  </div>
+
+  <div role="group" aria-label="אופן קנייה" style="margin: 12px 16px 0; padding: 4px; border-radius: 12px; background: #E8EBE5; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px">
+    <button style="height: 36px; border: none; border-radius: 9px; background: transparent; font-family: inherit; font-size: 13px; color: #3E4842">משלוח</button>
+    <button style="height: 36px; border: none; border-radius: 9px; background: transparent; font-family: inherit; font-size: 13px; color: #3E4842">בחנות</button>
+    <button aria-pressed="true" style="height: 36px; border: none; border-radius: 9px; background: #FFFFFF; font-family: inherit; font-size: 13px; font-weight: 600; color: #15201A; box-shadow: 0 1px 2px rgba(0,0,0,0.08)">משולב</button>
+  </div>
+
+  <div style="display: flex; justify-content: space-between; align-items: baseline; padding: 14px 20px 6px">
+    <h2 style="margin: 0; font-size: 13px; font-weight: 600; color: #3E4842">אוטומטי · עד 5 ק״מ מהבית</h2>
+    <a href="#" style="font-size: 12px">עוד 6 חנויות</a>
+  </div>
+  <div style="margin: 0 16px; background: #FFFFFF; border: 1px solid #E2E5DF; border-radius: 14px">
+    <label style="display: flex; align-items: center; gap: 10px; padding: 0 14px; height: 46px; border-bottom: 1px solid #EEF0EB"><input type="checkbox" checked style="width: 18px; height: 18px; margin: 0"><span style="flex: 1; font-size: 14px">שופרסל דיל · גבעתיים</span><span style="font-size: 12px; color: #56615A">0.8 ק״מ</span></label>
+    <label style="display: flex; align-items: center; gap: 10px; padding: 0 14px; height: 46px"><input type="checkbox" checked style="width: 18px; height: 18px; margin: 0"><span style="flex: 1; font-size: 14px">ויקטורי · רמת גן</span><span style="font-size: 12px; color: #56615A">2.4 ק״מ</span></label>
+  </div>
+
+  <h2 style="margin: 0; padding: 14px 20px 6px; font-size: 13px; font-weight: 600; color: #3E4842">חנויות שהוספתי</h2>
+  <div style="margin: 0 16px; background: #FFFFFF; border: 1px solid #E2E5DF; border-radius: 14px">
+    <label style="display: flex; align-items: center; gap: 10px; padding: 0 14px; height: 52px; border-bottom: 1px solid #EEF0EB"><input type="checkbox" checked style="width: 18px; height: 18px; margin: 0"><span style="flex: 1; display: flex; flex-direction: column"><span style="font-size: 14px">רמי לוי · ליד העבודה</span><span style="font-size: 11px; color: #56615A">9 ק״מ · בלי עלות עצירה</span></span><span style="font-size: 11px; font-weight: 600; padding: 4px 8px; border-radius: 999px; background: #EAF3EC; color: #14502F">בדרך שלי</span></label>
+    <label style="display: flex; align-items: center; gap: 10px; padding: 0 14px; height: 52px; border-bottom: 1px solid #EEF0EB"><input type="checkbox" checked style="width: 18px; height: 18px; margin: 0"><span style="flex: 1; display: flex; flex-direction: column"><span style="font-size: 14px">שופרסל אונליין</span><span style="font-size: 11px; color: #56615A">משלוח 29.90 ₪ · מינימום 250 ₪</span></span></label>
+    <label style="display: flex; align-items: center; gap: 10px; padding: 0 14px; height: 52px"><input type="checkbox" style="width: 18px; height: 18px; margin: 0"><span style="flex: 1; display: flex; flex-direction: column"><span style="font-size: 14px; color: #56615A; text-decoration: line-through">מגה בעיר · גבעתיים</span><span style="font-size: 11px; color: #56615A">הוצא מהחישוב</span></span></label>
+  </div>
+
+  <button style="margin: 10px 16px 0; height: 44px; border-radius: 12px; border: 1px dashed #B8C0B4; background: transparent; font-family: inherit; font-size: 14px; color: #1E6B45; font-weight: 500">+ הוספת חנות מהמפה או לפי שם</button>
+
+  <div style="margin: 10px 16px 0; padding: 12px 14px; background: #FFFFFF; border: 1px solid #E2E5DF; border-radius: 14px; display: flex; flex-direction: column; gap: 10px">
+    <label style="display: flex; align-items: center; gap: 10px"><span style="flex: 1; display: flex; flex-direction: column"><span style="font-size: 14px; font-weight: 600">לחפש רחוק יותר</span><span style="font-size: 12px; color: #56615A">עד 15 ק״מ: חיסכון נוסף משוער 9 ₪</span></span><input type="checkbox" role="switch" style="width: 40px; height: 22px; margin: 0"></label>
+    <div style="display: flex; align-items: center; justify-content: space-between; border-top: 1px solid #EEF0EB; padding-top: 10px">
+      <span style="font-size: 14px; font-weight: 600">מקסימום חנויות בתוכנית</span>
+      <div style="display: flex; align-items: center; border: 1px solid #E2E5DF; border-radius: 10px"><button aria-label="פחות" style="width: 32px; height: 32px; border: none; background: transparent; font-size: 18px; color: #15201A">−</button><span style="min-width: 18px; text-align: center; font-size: 14px; font-weight: 600">2</span><button aria-label="יותר" style="width: 32px; height: 32px; border: none; background: transparent; font-size: 18px; color: #15201A">+</button></div>
+    </div>
+  </div>
+
+  <div style="margin-top: auto; padding: 12px 16px 28px">
+    <a href="Basket.dc.html" style="height: 52px; border-radius: 14px; background: #1E6B45; color: #FFFFFF; font-size: 16px; font-weight: 600; display: flex; align-items: center; justify-content: center; text-decoration: none">חישוב הסל הזול</a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

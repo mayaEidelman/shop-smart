@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>רשימת קניות</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1E6B45}a:hover{color:#14502F}
+</style>
+</helmet>
+<div dir="rtl" style="width: 390px; height: 844px; box-sizing: border-box; background: #F5F6F2; font-family: Rubik, system-ui, sans-serif; color: #15201A; display: flex; flex-direction: column; overflow: hidden">
+  <header style="padding: 28px 20px 10px; display: flex; align-items: flex-end; justify-content: space-between">
+    <div style="display: flex; flex-direction: column; gap: 2px">
+      <h1 style="margin: 0; font-size: 26px; font-weight: 700">קניות שבועיות</h1>
+      <span style="font-size: 13px; color: #56615A">7 מוצרים · משותפת עם המשפחה</span>
+    </div>
+    <div aria-label="משותפת עם דנה ויואב" role="img" style="display: flex">
+      <span style="width: 32px; height: 32px; border-radius: 50%; background: #E4EDE6; color: #1E6B45; border: 2px solid #F5F6F2; font-size: 13px; font-weight: 600; display: flex; align-items: center; justify-content: center">ד</span>
+      <span style="width: 32px; height: 32px; margin-right: -10px; border-radius: 50%; background: #FDF1E6; color: #9A4A0B; border: 2px solid #F5F6F2; font-size: 13px; font-weight: 600; display: flex; align-items: center; justify-content: center">י</span>
+    </div>
+  </header>
+
+  <div style="margin: 6px 16px 0; display: flex; gap: 8px">
+    <label style="flex: 1; height: 48px; padding: 0 14px; border-radius: 14px; background: #FFFFFF; border: 1px solid #E2E5DF; display: flex; align-items: center; gap: 8px">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#56615A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">הוספת מוצר</span>
+      <input type="text" placeholder="הוספת מוצר לרשימה" style="flex: 1; min-width: 0; border: none; outline: none; background: transparent; font-family: inherit; font-size: 15px; color: #15201A">
+    </label>
+    <button aria-label="סריקת ברקוד" style="width: 48px; height: 48px; border-radius: 14px; border: 1px solid #E2E5DF; background: #FFFFFF; display: flex; align-items: center; justify-content: center; color: #15201A">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 7V4h3M21 7V4h-3M3 17v3h3M21 17v3h-3M7 8v8M10 8v8M13 8v8M17 8v8"/></svg>
+    </button>
+  </div>
+
+  <ul style="list-style: none; margin: 12px 16px 0; padding: 0; background: #FFFFFF; border: 1px solid #E2E5DF; border-radius: 16px">
+    <li style="display: flex; align-items: center; gap: 10px; padding: 9px 14px; border-bottom: 1px solid #EEF0EB">
+      <div style="flex: 1; display: flex; flex-direction: column; gap: 1px"><span style="font-size: 14px; font-weight: 600">חלב תנובה 3% 1 ל׳</span><span style="font-size: 12px; color: #1E6B45">תחליף מותר · 6.20–7.12 ₪</span></div>
+      <div style="display: flex; align-items: center; gap: 2px; border: 1px solid #E2E5DF; border-radius: 10px"><button aria-label="פחות" style="width: 32px; height: 32px; border: none; background: transparent; font-size: 18px; color: #15201A">−</button><span style="min-width: 16px; text-align: center; font-size: 14px; font-weight: 600">2</span><button aria-label="יותר" style="width: 32px; height: 32px; border: none; background: transparent; font-size: 18px; color: #15201A">+</button></div>
+    </li>
+    <li style="display: flex; align-items: center; gap: 10px; padding: 9px 14px; border-bottom: 1px solid #EEF0EB">
+      <div style="flex: 1; display: flex; flex-direction: column; gap: 1px"><span style="font-size: 14px; font-weight: 600">ביצים L תבנית 12</span><span style="font-size: 12px; color: #56615A">12.90–14.50 ₪</span></div>
+      <div style="display: flex; align-items: center; gap: 2px; border: 1px solid #E2E5DF; border-radius: 10px"><button aria-label="פחות" style="width: 32px; height: 32px; border: none; background: transparent; font-size: 18px; color: #15201A">−</button><span style="min-width: 16px; text-align: center; font-size: 14px; font-weight: 600">1</span><button aria-label="יותר" style="width: 32px; height: 32px; border: none; background: transparent; font-size: 18px; color: #15201A">+</button></div>
+    </li>
+    <li style="display: flex; align-items: center; gap: 10px; padding: 9px 14px; border-bottom: 1px solid #EEF0EB">
+      <div style="flex: 1; display: flex; flex-direction: column; gap: 1px"><span style="font-size: 14px; font-weight: 600">עגבניות</span><span style="font-size: 12px; color: #56615A">לפי משקל · 1 ק״ג</span></div>
+      <div style="display: flex; align-items: center; gap: 2px; border: 1px solid #E2E5DF; border-radius: 10px"><button aria-label="פחות" style="width: 32px; height: 32px; border: none; background: transparent; font-size: 18px; color: #15201A">−</button><span style="min-width: 16px; text-align: center; font-size: 14px; font-weight: 600">1</span><button aria-label="יותר" style="width: 32px; height: 32px; border: none; background: transparent; font-size: 18px; color: #15201A">+</button></div>
+    </li>
+    <li style="display: flex; align-items: center; gap: 10px; padding: 9px 14px; border-bottom: 1px solid #EEF0EB">
+      <div style="flex: 1; display: flex; flex-direction: column; gap: 1px"><span style="font-size: 14px; font-weight: 600">גבינה צהובה 28% 200 ג׳</span><span style="font-size: 12px; color: #56615A">14.90–18.90 ₪</span></div>
+      <div style="display: flex; align-items: center; gap: 2px; border: 1px solid #E2E5DF; border-radius: 10px"><button aria-label="פחות" style="width: 32px; height: 32px; border: none; background: transparent; font-size: 18px; color: #15201A">−</button><span style="min-width: 16px; text-align: center; font-size: 14px; font-weight: 600">1</span><button aria-label="יותר" style="width: 32px; height: 32px; border: none; background: transparent; font-size: 18px; color: #15201A">+</button></div>
+    </li>
+    <li style="display: flex; align-items: center; gap: 10px; padding: 9px 14px; border-bottom: 1px solid #EEF0EB">
+      <div style="flex: 1; display: flex; flex-direction: column; gap: 1px"><span style="font-size: 14px; font-weight: 600">אורז פרסי 1 ק״ג</span><span style="font-size: 12px; color: #1E6B45">תחליף מותר · 8.90–12.90 ₪</span></div>
+      <div style="display: flex; align-items: center; gap: 2px; border: 1px solid #E2E5DF; border-radius: 10px"><button aria-label="פחות" style="width: 32px; height: 32px; border: none; background: transparent; font-size: 18px; color: #15201A">−</button><span style="min-width: 16px; text-align: center; font-size: 14px; font-weight: 600">2</span><button aria-label="יותר" style="width: 32px; height: 32px; border: none; background: transparent; font-size: 18px; color: #15201A">+</button></div>
+    </li>
+    <li style="display: flex; align-items: center; gap: 10px; padding: 9px 14px; border-bottom: 1px solid #EEF0EB">
+      <div style="flex: 1; display: flex; flex-direction: column; gap: 1px"><span style="font-size: 14px; font-weight: 600">שמן קנולה 1 ל׳</span><span style="font-size: 12px; color: #9A4A0B">המחיר עלה לפני מבצע</span></div>
+      <div style="display: flex; align-items: center; gap: 2px; border: 1px solid #E2E5DF; border-radius: 10px"><button aria-label="פחות" style="width: 32px; height: 32px; border: none; background: transparent; font-size: 18px; color: #15201A">−</button><span style="min-width: 16px; text-align: center; font-size: 14px; font-weight: 600">1</span><button aria-label="יותר" style="width: 32px; height: 32px; border: none; background: transparent; font-size: 18px; color: #15201A">+</button></div>
+    </li>
+    <li style="display: flex; align-items: center; gap: 10px; padding: 9px 14px">
+      <div style="flex: 1; display: flex; flex-direction: column; gap: 1px"><span style="font-size: 14px; font-weight: 600">נייר טואלט 32 גלילים</span><span style="font-size: 12px; color: #56615A">39.90–54.90 ₪</span></div>
+      <div style="display: flex; align-items: center; gap: 2px; border: 1px solid #E2E5DF; border-radius: 10px"><button aria-label="פחות" style="width: 32px; height: 32px; border: none; background: transparent; font-size: 18px; color: #15201A">−</button><span style="min-width: 16px; text-align: center; font-size: 14px; font-weight: 600">1</span><button aria-label="יותר" style="width: 32px; height: 32px; border: none; background: transparent; font-size: 18px; color: #15201A">+</button></div>
+    </li>
+  </ul>
+
+  <div style="margin-top: auto; padding: 12px 16px; display: flex; flex-direction: column; gap: 8px">
+    <a href="Basket.dc.html" style="height: 52px; border-radius: 14px; background: #1E6B45; color: #FFFFFF; font-size: 16px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none">מצאו לי את הסל הזול</a>
+    <a href="Stores.dc.html" style="height: 40px; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 500; color: #1E6B45">חנויות לחישוב: 8 בסביבה + 2 שהוספתי</a>
+  </div>
+
+  <nav aria-label="ניווט ראשי" style="display: flex; justify-content: space-around; padding: 8px 4px 24px; background: #FFFFFF; border-top: 1px solid #E2E5DF">
+    <a href="Home.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 3px; min-width: 56px; padding-top: 4px; text-decoration: none; color: #56615A; font-size: 11px">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-5h4v5"/></svg>בית</a>
+    <a href="Main.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 3px; min-width: 56px; padding-top: 4px; text-decoration: none; color: #56615A; font-size: 11px">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>השוואה</a>
+    <a href="List.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 3px; min-width: 56px; padding-top: 4px; text-decoration: none; color: #1E6B45; font-size: 11px; font-weight: 600">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18l-2 12H5z"/><path d="M8 6l3-3M16 6l-3-3"/></svg>סל</a>
+    <a href="Watch.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 3px; min-width: 56px; padding-top: 4px; text-decoration: none; color: #56615A; font-size: 11px">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>מעקב</a>
+    <a href="Wallet.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 3px; min-width: 56px; padding-top: 4px; text-decoration: none; color: #56615A; font-size: 11px">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg>מועדונים</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

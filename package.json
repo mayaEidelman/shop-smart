@@ -1,0 +1,27 @@
+{
+  "name": "shop-smart",
+  "private": true,
+  "packageManager": "pnpm@10.34.9",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "prettier": "@app/config/prettier",
+  "scripts": {
+    "dev": "pnpm --filter @app/mobile start",
+    "web": "pnpm --filter @app/mobile web",
+    "ios": "pnpm --filter @app/mobile ios",
+    "android": "pnpm --filter @app/mobile android",
+    "build": "turbo run build",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "@app/config": "workspace:*",
+    "eslint": "^9.39.5",
+    "prettier": "^3.10.2",
+    "turbo": "^2.11.14",
+    "typescript": "~6.0.3"
+  }
+}
